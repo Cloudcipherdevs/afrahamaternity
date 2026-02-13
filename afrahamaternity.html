@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afraha Maternity & Nursing Home - Compassionate Care in Nakuru</title>
+    <meta name="description" content="Leading maternity and nursing home in Nakuru. NHIF accredited, 24/7 emergency care, experienced staff. Safe, affordable, compassionate births.">
+    
+    <!-- Schema.org Markup for Medical Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Afraha Maternity and Nursing Home",
+      "description": "Comprehensive maternity, pediatric, and nursing services in Nakuru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Afraha Stadium Road",
+        "addressLocality": "Nakuru",
+        "addressRegion": "Nakuru County",
+        "addressCountry": "KE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-0.3031",
+        "longitude": "36.0800"
+      },
+      "telephone": "+254-XXX-XXXXXX",
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-24:00",
+      "priceRange": "$$",
+      "medicalSpecialty": ["Maternity", "Pediatrics", "General Nursing"]
+    }
+    </script>
+    
+    <!-- Google Fonts - Distinctive Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Brand Colors - Medical Minimalist */
+            --deep-navy: #1A365D;
+            --calm-teal: #2C7A7B;
+            --warm-white: #F7FAFC;
+            --soft-cream: #FFFAF0;
+            --trust-blue: #3182CE;
+            --accent-coral: #FC8181;
+            --success-green: #48BB78;
+            --emergency-red: #E53E3E;
+            
+            /* Gradients */
+            --gradient-hero: linear-gradient(135deg, #1A365D 0%, #2C7A7B 100%);
+            --gradient-soft: linear-gradient(180deg, #F7FAFC 0%, #E6FFFA 100%);
+            --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+            
+            /* Typography */
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'DM Sans', sans-serif;
+            
+            /* Spacing */
+            --radius-soft: 1.5rem;
+            --radius-card: 1.25rem;
+            --spacing-section: 6rem;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--deep-navy);
+            background-color: var(--warm-white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        
+        /* ==================== GLASSMORPHISM HEADER ==================== */
+        
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 2rem;
+            background: rgba(247, 250, 252, 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(26, 54, 93, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .header.scrolled {
+            padding: 0.75rem 2rem;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 4px 30px rgba(26, 54, 93, 0.08);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--deep-navy);
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+        
+        .logo-accent {
+            color: var(--calm-teal);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: var(--deep-navy);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--calm-teal);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--calm-teal);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .emergency-btn {
+            background: var(--emergency-red);
+            color: white;
+            padding: 0.75rem 1.75rem;
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(229, 62, 62, 0.3);
+        }
+        
+        .emergency-btn:hover {
+            background: #C53030;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(229, 62, 62, 0.4);
+        }
+        
+        .emergency-btn::before {
+            content: '🚨';
+            font-size: 1.1rem;
+        }
+        
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 0.4rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .menu-toggle span {
+            width: 28px;
+            height: 3px;
+            background: var(--deep-navy);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        /* ==================== HERO SECTION ==================== */
+        
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 4rem;
+            padding: 8rem 2rem 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .hero-content {
+            animation: fadeInUp 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #E6FFFA 0%, #B2F5EA 100%);
+            color: var(--calm-teal);
+            padding: 0.5rem 1.25rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            line-height: 1.1;
+            font-weight: 800;
+            color: var(--deep-navy);
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .hero-highlight {
+            color: var(--calm-teal);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            color: #4A5568;
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+        }
+        
+        .hero-cta-group {
+            display: flex;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary {
+            background: var(--gradient-hero);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: 0 10px 30px rgba(26, 54, 93, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(26, 54, 93, 0.4);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--deep-navy);
+            padding: 1rem 2.5rem;
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--deep-navy);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--deep-navy);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .hero-image-container {
+            position: relative;
+            height: 600px;
+            animation: fadeInRight 1s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both;
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: var(--radius-soft);
+            box-shadow: 0 20px 60px rgba(26, 54, 93, 0.15);
+        }
+        
+        .trust-badge {
+            position: absolute;
+            bottom: 2rem;
+            right: 2rem;
+            background: white;
+            padding: 1.75rem 2rem;
+            border-radius: var(--radius-card);
+            box-shadow: 0 10px 40px rgba(26, 54, 93, 0.2);
+            border: 3px solid var(--success-green);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .trust-badge-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .trust-badge h3 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--success-green);
+            margin-bottom: 0.25rem;
+        }
+        
+        .trust-badge p {
+            font-size: 0.85rem;
+            color: #718096;
+            margin: 0;
+        }
+        
+        /* ==================== TRUST BAR ==================== */
+        
+        .trust-bar {
+            background: var(--gradient-soft);
+            padding: 3rem 2rem;
+            overflow: hidden;
+            border-top: 1px solid rgba(26, 54, 93, 0.1);
+            border-bottom: 1px solid rgba(26, 54, 93, 0.1);
+        }
+        
+        .trust-bar-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .trust-bar-header h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--deep-navy);
+            margin-bottom: 0.5rem;
+        }
+        
+        .trust-bar-header p {
+            color: #718096;
+            font-size: 1rem;
+        }
+        
+        .trust-marquee {
+            display: flex;
+            gap: 4rem;
+            animation: scroll 30s linear infinite;
+        }
+        
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 180px;
+            padding: 1.5rem;
+            background: white;
+            border-radius: var(--radius-card);
+            box-shadow: 0 4px 15px rgba(26, 54, 93, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .trust-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .trust-item-logo {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .trust-item p {
+            font-weight: 600;
+            color: var(--deep-navy);
+            text-align: center;
+            margin: 0;
+        }
+        
+        /* ==================== SERVICES SECTION ==================== */
+        
+        .services {
+            padding: var(--spacing-section) 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #FED7D7 0%, #FEB2B2 100%);
+            color: var(--emergency-red);
+            padding: 0.5rem 1.25rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header h2 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            color: var(--deep-navy);
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .section-header p {
+            font-size: 1.15rem;
+            color: #718096;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            box-shadow: 0 4px 20px rgba(26, 54, 93, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-hero);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 50px rgba(26, 54, 93, 0.15);
+            border-color: var(--calm-teal);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+        
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--deep-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .service-card p {
+            color: #718096;
+            margin-bottom: 1.75rem;
+            line-height: 1.7;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .service-features li {
+            padding: 0.5rem 0;
+            color: #4A5568;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .service-features li::before {
+            content: '✓';
+            color: var(--success-green);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        
+        .service-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn-learn {
+            flex: 1;
+            min-width: 140px;
+            background: var(--deep-navy);
+            color: white;
+            padding: 0.85rem 1.5rem;
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-learn:hover {
+            background: var(--calm-teal);
+            transform: translateY(-2px);
+        }
+        
+        .btn-whatsapp {
+            flex: 1;
+            min-width: 140px;
+            background: #25D366;
+            color: white;
+            padding: 0.85rem 1.5rem;
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        .btn-whatsapp:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+        }
+        
+        .btn-whatsapp::before {
+            content: '💬';
+            font-size: 1.1rem;
+        }
+        
+        /* ==================== NAKURU PROOF SECTION ==================== */
+        
+        .nakuru-proof {
+            background: var(--gradient-hero);
+            padding: var(--spacing-section) 2rem;
+            color: white;
+        }
+        
+        .nakuru-proof-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .proof-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .proof-header h2 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .proof-header p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .proof-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        /* Testimonial Slider */
+        .testimonial-slider {
+            position: relative;
+        }
+        
+        .testimonial {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .testimonial-quote {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+        
+        .author-info h4 {
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        
+        .author-info p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        
+        .testimonial-nav {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-dot.active {
+            background: white;
+            width: 32px;
+            border-radius: 6px;
+        }
+        
+        /* Patient Journey */
+        .patient-journey {
+            display: grid;
+            gap: 2rem;
+        }
+        
+        .journey-step {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: white;
+            color: var(--deep-navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        .step-content h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .step-content p {
+            opacity: 0.9;
+            line-height: 1.7;
+            margin: 0;
+        }
+        
+        /* ==================== STATS COUNTER ==================== */
+        
+        .stats-bar {
+            background: white;
+            padding: 3rem 2rem;
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--calm-teal);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            color: #4A5568;
+            font-weight: 600;
+        }
+        
+        /* ==================== CONTACT SECTION ==================== */
+        
+        .contact {
+            padding: var(--spacing-section) 2rem;
+            background: var(--gradient-soft);
+        }
+        
+        .contact-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .contact-info h2 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            color: var(--deep-navy);
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .contact-info p {
+            font-size: 1.15rem;
+            color: #718096;
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+        }
+        
+        .contact-details {
+            display: grid;
+            gap: 1.5rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.25rem;
+            background: white;
+            border-radius: var(--radius-card);
+            box-shadow: 0 4px 15px rgba(26, 54, 93, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            transform: translateX(10px);
+        }
+        
+        .contact-icon {
+            font-size: 2rem;
+            color: var(--calm-teal);
+        }
+        
+        .contact-text h4 {
+            font-weight: 700;
+            color: var(--deep-navy);
+            margin-bottom: 0.25rem;
+        }
+        
+        .contact-text p {
+            margin: 0;
+            color: #718096;
+        }
+        
+        .contact-text a {
+            color: var(--calm-teal);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-text a:hover {
+            text-decoration: underline;
+        }
+        
+        .map-container {
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(26, 54, 93, 0.15);
+            height: 500px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* ==================== WHATSAPP FLOAT BUTTON ==================== */
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 999;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .whatsapp-btn {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: #25D366;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5);
+        }
+        
+        .whatsapp-btn::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            width: 18px;
+            height: 18px;
+            background: var(--success-green);
+            border-radius: 50%;
+            border: 3px solid white;
+            animation: pulse-dot 2s infinite;
+        }
+        
+        @keyframes pulse-dot {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.8;
+            }
+        }
+        
+        .whatsapp-icon {
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 100%;
+            margin-right: 1rem;
+            background: white;
+            padding: 1rem 1.5rem;
+            border-radius: var(--radius-card);
+            box-shadow: 0 8px 30px rgba(26, 54, 93, 0.15);
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateX(10px);
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .whatsapp-tooltip h4 {
+            font-weight: 700;
+            color: var(--deep-navy);
+            margin-bottom: 0.25rem;
+        }
+        
+        .whatsapp-tooltip p {
+            color: #718096;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        
+        /* ==================== FOOTER ==================== */
+        
+        .footer {
+            background: var(--deep-navy);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-brand p {
+            opacity: 0.8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--calm-teal);
+            transform: translateY(-3px);
+        }
+        
+        .footer-section h4 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--calm-teal);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.6;
+        }
+        
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        
+        @media (max-width: 968px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                flex-direction: column;
+                background: white;
+                padding: 2rem;
+                box-shadow: 0 10px 30px rgba(26, 54, 93, 0.15);
+                transition: left 0.3s ease;
+                gap: 1.5rem;
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .menu-toggle {
+                display: flex;
+            }
+            
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding-top: 6rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-cta-group {
+                justify-content: center;
+            }
+            
+            .hero-image-container {
+                height: 400px;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .proof-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .whatsapp-float {
+                bottom: 1rem;
+                right: 1rem;
+            }
+            
+            .whatsapp-btn {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .whatsapp-tooltip {
+                display: none;
+            }
+        }
+        
+        /* ==================== SCROLL ANIMATIONS ==================== */
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- GLASSMORPHISM HEADER -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">Afraha <span class="logo-accent">Maternity</span></a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+254101514612" class="emergency-btn">Emergency Call</a></li>
+            </ul>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">🏥 NHIF Accredited • 24/7 Care</span>
+            <h1>
+                <span class="hero-highlight">Compassionate Care</span><br>
+                for Every Stage of Life
+            </h1>
+            <p>
+                Providing Nakuru families with excellence in maternity services, pediatric care, 
+                and comprehensive nursing support. Safe, affordable, and trusted by over 5,000 families.
+            </p>
+            <div class="hero-cta-group">
+                <a href="https://wa.me/254101514612?text=Hi%20Afraha%20Maternity,%20I%20would%20like%20to%20book%20an%20appointment." class="btn-primary">
+                    Book Appointment
+                    <span>→</span>
+                </a>
+                <a href="#services" class="btn-secondary">Our Services</a>
+            </div>
+        </div>
+        
+        <div class="hero-image-container">
+            <!-- Replace with actual image -->
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Crect fill='%232C7A7B' width='600' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' fill='white'%3EMother %26 Baby Image%3C/text%3E%3C/svg%3E" alt="Afraha Maternity Care" class="hero-image">
+            
+            <div class="trust-badge">
+                <div class="trust-badge-icon">✓</div>
+                <h3>NHIF Accredited</h3>
+                <p>Full insurance coverage</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="trust-bar-header">
+            <h3>Trusted Insurance Partners</h3>
+            <p>We accept all major insurance providers in Kenya</p>
+        </div>
+        
+        <div class="trust-marquee">
+            <!-- First set -->
+            <div class="trust-item">
+                <div class="trust-item-logo">🏥</div>
+                <p>NHIF</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🛡️</div>
+                <p>Jubilee Health</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">💼</div>
+                <p>CIC Insurance</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🏢</div>
+                <p>AAR Healthcare</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">⚕️</div>
+                <p>Britam Health</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🏛️</div>
+                <p>Madison Insurance</p>
+            </div>
+            
+            <!-- Duplicate set for seamless scroll -->
+            <div class="trust-item">
+                <div class="trust-item-logo">🏥</div>
+                <p>NHIF</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🛡️</div>
+                <p>Jubilee Health</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">💼</div>
+                <p>CIC Insurance</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🏢</div>
+                <p>AAR Healthcare</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">⚕️</div>
+                <p>Britam Health</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-item-logo">🏛️</div>
+                <p>Madison Insurance</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <span class="section-badge">Our Core Services</span>
+            <h2>Comprehensive Healthcare Excellence</h2>
+            <p>From prenatal care to pediatrics, we're with you every step of the way</p>
+        </div>
+        
+        <div class="services-grid">
+            <!-- Maternity Services -->
+            <div class="service-card fade-in">
+                <span class="service-icon">👶</span>
+                <h3>Maternity & Antenatal</h3>
+                <p>Complete maternity care with experienced midwives and obstetricians, ensuring safe deliveries for mother and baby.</p>
+                
+                <ul class="service-features">
+                    <li>24/7 Labor & Delivery Suite</li>
+                    <li>Prenatal & Postnatal Clinics</li>
+                    <li>Normal & Cesarean Deliveries</li>
+                    <li>Breastfeeding Support</li>
+                </ul>
+                
+                <div class="service-cta-group">
+                    <a href="#contact" class="btn-learn">Learn More</a>
+                    <a href="https://wa.me/254101514612?text=I%27d%20like%20to%20book%20a%20maternity%20appointment" class="btn-whatsapp">WhatsApp</a>
+                </div>
+            </div>
+            
+            <!-- Pediatrics -->
+            <div class="service-card fade-in">
+                <span class="service-icon">🧸</span>
+                <h3>Child Health (Pediatrics)</h3>
+                <p>Specialized care for infants, children, and adolescents with a focus on preventive health and wellness.</p>
+                
+                <ul class="service-features">
+                    <li>Well Baby Clinics</li>
+                    <li>Immunization Programs</li>
+                    <li>Growth Monitoring</li>
+                    <li>Pediatric Emergency Care</li>
+                </ul>
+                
+                <div class="service-cta-group">
+                    <a href="#contact" class="btn-learn">Learn More</a>
+                    <a href="https://wa.me/254101514612?text=I%27d%20like%20to%20book%20a%20pediatric%20appointment" class="btn-whatsapp">WhatsApp</a>
+                </div>
+            </div>
+            
+            <!-- General Nursing -->
+            <div class="service-card fade-in">
+                <span class="service-icon">⚕️</span>
+                <h3>General Nursing Services</h3>
+                <p>Round-the-clock inpatient and outpatient services for the entire Nakuru community.</p>
+                
+                <ul class="service-features">
+                    <li>24/7 Inpatient Care</li>
+                    <li>Outpatient Consultations</li>
+                    <li>Laboratory & Pharmacy</li>
+                    <li>Minor Surgical Procedures</li>
+                </ul>
+                
+                <div class="service-cta-group">
+                    <a href="#contact" class="btn-learn">Learn More</a>
+                    <a href="https://wa.me/254101514612?text=I%27d%20like%20to%20book%20a%20general%20consultation" class="btn-whatsapp">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- NAKURU PROOF SECTION -->
+    <section class="nakuru-proof" id="testimonials">
+        <div class="nakuru-proof-container">
+            <div class="proof-header">
+                <h2>Trusted by Nakuru Families</h2>
+                <p>Real stories from our community</p>
+            </div>
+            
+            <div class="proof-content">
+                <!-- Testimonial Slider -->
+                <div class="testimonial-slider">
+                    <div class="testimonial">
+                        <p class="testimonial-quote">
+                            "The midwives at Afraha made my first delivery so peaceful. I felt supported and safe 
+                            throughout the entire process. The care was exceptional and the staff truly compassionate."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩</div>
+                            <div class="author-info">
+                                <h4>Sarah W.</h4>
+                                <p>Nakuru Resident • Mother of 2</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-nav">
+                        <span class="nav-dot active"></span>
+                        <span class="nav-dot"></span>
+                        <span class="nav-dot"></span>
+                    </div>
+                </div>
+                
+                <!-- Patient Journey -->
+                <div class="patient-journey">
+                    <div class="journey-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Check-In</h3>
+                            <p>Quick registration with our friendly front desk. We accept walk-ins and appointments.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="journey-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Compassionate Care</h3>
+                            <p>Receive personalized treatment from our experienced medical team in comfortable facilities.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="journey-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Recovery & Follow-Up</h3>
+                            <p>Continued support with post-treatment care and scheduled follow-up appointments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- STATS COUNTER -->
+    <section class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number" data-target="5000">0</span>
+                <p class="stat-label">Successful Deliveries</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="15">0</span>
+                <p class="stat-label">Years of Service</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="30">0</span>
+                <p class="stat-label">Medical Professionals</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <p class="stat-label">Emergency Care</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Visit Us in Nakuru</h2>
+                <p>
+                    Centrally located and easily accessible for all Nakuru residents. 
+                    We're here for you 24 hours a day, 7 days a week.
+                </p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h4>Our Location</h4>
+                            <p>Afraha Stadium Road, Nakuru, Kenya</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+254101514612">+254 101 514612</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div class="contact-text">
+                            <h4>We're Open</h4>
+                            <p>24 Hours • 7 Days a Week</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:info@aframaternity.co.ke">info@aframaternity.co.ke</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <!-- Google Maps Embed - Afraha Stadium, Nakuru -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15958.847204420663!2d36.05892887585649!3d-0.3030827999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1829931f5a7f1b2b%3A0x8b1f1c5a6e9e8c1a!2sAfraha%20Stadium%2C%20Nakuru!5e0!3m2!1sen!2ske!4v1707912345678"
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>Afraha Maternity</h3>
+                <p>
+                    Providing compassionate, professional healthcare to Nakuru families 
+                    since 2010. Your health, our priority.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">💬</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Maternity Care</a></li>
+                    <li><a href="#services">Pediatrics</a></li>
+                    <li><a href="#services">General Nursing</a></li>
+                    <li><a href="#services">Laboratory</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Patient Info</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Insurance Partners</a></li>
+                    <li><a href="#">Visiting Hours</a></li>
+                    <li><a href="#">Patient Rights</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Afraha Maternity and Nursing Home. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- WHATSAPP FLOAT BUTTON -->
+    <div class="whatsapp-float">
+        <div class="whatsapp-tooltip">
+            <h4>Chat with us!</h4>
+            <p>We're online now</p>
+        </div>
+        <a href="https://wa.me/254101514612?text=Hi%20Afraha%20Maternity,%20I%20would%20like%20to%20book%20an%20appointment." class="whatsapp-btn">
+            <span class="whatsapp-icon">💬</span>
+        </a>
+    </div>
+    
+    <!-- JAVASCRIPT -->
+    <script>
+        // ==================== SCROLL HEADER EFFECT ====================
+        const header = document.getElementById('header');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // ==================== MOBILE MENU TOGGLE ====================
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // ==================== STATS COUNTER ANIMATION ====================
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    if (target) {
+                        animateCounter(entry.target, target);
+                    }
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        document.querySelectorAll('.stat-number').forEach(stat => {
+            statsObserver.observe(stat);
+        });
+        
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 50;
+            const duration = 2000;
+            const stepTime = duration / 50;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, stepTime);
+        }
+        
+        // ==================== SCROLL FADE-IN ANIMATIONS ====================
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        
+        document.querySelectorAll('.fade-in').forEach(element => {
+            fadeInObserver.observe(element);
+        });
+        
+        // ==================== SMOOTH SCROLL ====================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // ==================== TESTIMONIAL SLIDER ====================
+        const testimonials = [
+            {
+                quote: "The midwives at Afraha made my first delivery so peaceful. I felt supported and safe throughout the entire process. The care was exceptional and the staff truly compassionate.",
+                author: "Sarah W.",
+                role: "Nakuru Resident • Mother of 2",
+                avatar: "👩"
+            },
+            {
+                quote: "Best pediatric care in Nakuru! Dr. Kamau and the team have been amazing with our twins. They take time to explain everything and truly care about our children's wellbeing.",
+                author: "James M.",
+                role: "Parent • Nakuru",
+                avatar: "👨"
+            },
+            {
+                quote: "Affordable, professional, and available 24/7. When my mother needed emergency care at 2 AM, they were ready and waiting. Thank you Afraha team!",
+                author: "Grace K.",
+                role: "Family Caregiver",
+                avatar: "👩‍⚕️"
+            }
+        ];
+        
+        let currentTestimonial = 0;
+        
+        function updateTestimonial() {
+            const testimonial = testimonials[currentTestimonial];
+            const testimonialElement = document.querySelector('.testimonial');
+            
+            testimonialElement.innerHTML = `
+                <p class="testimonial-quote">${testimonial.quote}</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">${testimonial.avatar}</div>
+                    <div class="author-info">
+                        <h4>${testimonial.author}</h4>
+                        <p>${testimonial.role}</p>
+                    </div>
+                </div>
+            `;
+            
+            // Update dots
+            document.querySelectorAll('.nav-dot').forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentTestimonial);
+            });
+        }
+        
+        // Auto-rotate testimonials
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            updateTestimonial();
+        }, 7000);
+        
+        // Manual dot navigation
+        document.querySelectorAll('.nav-dot').forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentTestimonial = index;
+                updateTestimonial();
+            });
+        });
+    </script>
+</body>
+</html>
